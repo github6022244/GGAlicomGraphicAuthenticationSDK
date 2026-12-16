@@ -1,10 +1,10 @@
 Pod::Spec.new do |s|
   # ===================== 基础信息 =====================
   s.name         = "GGAlicomGraphicAuthenticationSDK"
-  s.version      = "0.1.6"
+  s.version      = "0.1.7"
   s.summary      = "阿里云验证码保护 SDK（AlicomCaptcha4）- 静态框架版，SDK版本1.8.3.2"
   s.description  = <<-DESC
-                    阿里云验证码保护 SDK，支持滑块/点选验证，适配 iOS 9.0+，
+                    阿里云验证码保护 SDK，支持滑块/点选验证，
                     包含 framework 核心库和 bundle 资源包，已配置 -ObjC 链接参数。
                    DESC
   s.homepage     = "https://help.aliyun.com/document_detail/2189838.html"
@@ -30,7 +30,7 @@ Pod::Spec.new do |s|
     LICENSE
   }
   s.author       = { "GG" => "1563084860@qq.com" }
-  s.platform     = :ios, "13.0"
+  s.platform     = :ios, "15.0"
   s.requires_arc = true
   s.static_framework = true
 

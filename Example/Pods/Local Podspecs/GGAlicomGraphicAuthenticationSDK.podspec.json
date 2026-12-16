@@ -1,8 +1,8 @@
 {
   "name": "GGAlicomGraphicAuthenticationSDK",
-  "version": "0.1.4",
-  "summary": "阿里云验证码保护 SDK（AlicomCaptcha4）- 静态框架版",
-  "description": "阿里云验证码保护 SDK，支持滑块/点选验证，适配 iOS 9.0+，\n包含 framework 核心库和 bundle 资源包，已配置 -ObjC 链接参数。",
+  "version": "0.1.7",
+  "summary": "阿里云验证码保护 SDK（AlicomCaptcha4）- 静态框架版，SDK版本1.8.3.2",
+  "description": "阿里云验证码保护 SDK，支持滑块/点选验证，\n包含 framework 核心库和 bundle 资源包，已配置 -ObjC 链接参数。",
   "homepage": "https://help.aliyun.com/document_detail/2189838.html",
   "license": {
     "type": "MIT",
@@ -12,13 +12,13 @@
     "GG": "1563084860@qq.com"
   },
   "platforms": {
-    "ios": "13.0"
+    "ios": "15.0"
   },
   "requires_arc": true,
   "static_framework": true,
   "source": {
     "git": "https://github.com/github6022244/GGAlicomGraphicAuthenticationSDK.git",
-    "tag": "0.1.4"
+    "tag": "0.1.7"
   },
   "vendored_frameworks": "GGAlicomGraphicAuthenticationSDK/Classes/XCFramework/AlicomCaptcha4.xcframework",
   "resources": [

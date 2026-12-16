@@ -9,7 +9,7 @@ PODS:
   - FBSnapshotTestCase/Core (2.1.4)
   - FBSnapshotTestCase/SwiftSupport (2.1.4):
     - FBSnapshotTestCase/Core
-  - GGAlicomGraphicAuthenticationSDK (0.1.4)
+  - GGAlicomGraphicAuthenticationSDK (0.1.7)
   - Specta (1.0.7)
 
 DEPENDENCIES:
@@ -34,9 +34,9 @@ SPEC CHECKSUMS:
   Expecta: 3b6bd90a64b9a1dcb0b70aa0e10a7f8f631667d5
   "Expecta+Snapshots": dcff217eef506dabd6dfdc7864ea2da321fafbb8
   FBSnapshotTestCase: 094f9f314decbabe373b87cc339bea235a63e07a
-  GGAlicomGraphicAuthenticationSDK: 9fcfceeebc9a78eddcd59dae6ce28ab45b49c494
+  GGAlicomGraphicAuthenticationSDK: 36ab69c3baca0fdc2a89d26c18e3bf9b8a471817
   Specta: 3e1bd89c3517421982dc4d1c992503e48bd5fe66
 
-PODFILE CHECKSUM: ff82f28ec8fd8e64d9a3297977fad6ff1243f61e
+PODFILE CHECKSUM: ba260675965cde985247dd8583b91c0c7fee5e75
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
