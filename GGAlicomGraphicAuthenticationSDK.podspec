@@ -1,7 +1,7 @@
 Pod::Spec.new do |s|
   # ===================== 基础信息 =====================
   s.name         = "GGAlicomGraphicAuthenticationSDK"
-  s.version      = "0.1.7"
+  s.version      = "0.1.8"
   s.summary      = "阿里云验证码保护 SDK（AlicomCaptcha4）- 静态框架版，SDK版本1.8.3.2"
   s.description  = <<-DESC
                     阿里云验证码保护 SDK，支持滑块/点选验证，
