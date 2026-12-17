@@ -37,7 +37,7 @@ let package = Package(
                 .linkedFramework("AVFoundation"),
                 .linkedLibrary("z"),
                 .linkedLibrary("c++"),
-                .unsafeFlags(["-ObjC"])
+                // .unsafeFlags(["-ObjC"])
             ]
         ),
         .binaryTarget(
